@@ -1,0 +1,17 @@
+# local data and outputs
+data/
+results/
+*.csv
+*.parquet
+*.pkl
+
+# secrets and local settings
+.env
+.env.*
+!.env.example
+
+# tooling
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
